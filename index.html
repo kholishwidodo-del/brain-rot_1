@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infografik Interaktif: Brain Rot & Neuroplastisitas</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Plus Jakarta Sans & Fredoka -->
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .heading-font {
+            font-family: 'Fredoka', sans-serif;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-10px) rotate(1deg); }
+        }
+        @keyframes spin-slow {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        .animate-float {
+            animation: float 6s ease-in-out infinite;
+        }
+        .animate-spin-slow {
+            animation: spin-slow 20s linear infinite;
+        }
+        .spiral-eye {
+            animation: spin-slow 3s linear infinite;
+            transform-origin: center;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 min-h-screen">
+
+    <!-- Header Branding Madrasah -->
+    <header class="bg-emerald-800 text-white py-4 px-6 shadow-md">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+            <div class="flex items-center gap-3">
+                <div class="bg-white p-1.5 rounded-full">
+                    <svg class="w-8 h-8 text-emerald-800" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+                    </svg>
+                </div>
+                <div>
+                    <h3 class="text-xs font-bold tracking-widest uppercase opacity-75">Sains Madrasah IX • Kurikulum Merdeka</h3>
+                    <h1 class="text-lg font-extrabold tracking-tight">MTsN 1 KOTA MALANG</h1>
+                    <p class="text-[10px] text-emerald-200 mt-0.5 font-medium">Dibuat oleh: Mohamad Kholish Widodo, S.Pd., M.Pd.</p>
+                </div>
+            </div>
+            <div class="text-center md:text-right">
+                <span class="inline-block bg-emerald-700 px-3 py-1 rounded-full text-xs font-semibold">Bab 1: Sistem Koordinasi & Homeostasis</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-4 py-8">
+        
+        <!-- Jumbotron Informasi Buku -->
+        <div class="bg-gradient-to-r from-emerald-700 to-teal-600 rounded-2xl p-6 md:p-8 text-white shadow-xl mb-8 relative overflow-hidden">
+            <div class="absolute right-0 top-0 opacity-10 transform translate-x-12 -translate-y-6">
+                <svg class="w-80 h-80" fill="currentColor" viewBox="0 0 20 20"><path d="M9 4.804A7.968 7.968 0 005.5 4c-1.255 0-2.443.29-3.5.804v10A7.969 7.969 0 015.5 14c1.669 0 3.218.51 4.5 1.385A7.962 7.962 0 0114.5 14c1.255 0 2.443.29 3.5.804v-10A7.968 7.968 0 0014.5 4c-1.255 0-2.443.29-3.5.804V12a1 1 0 11-2 0V4.804z"></path></svg>
+            </div>
+            <div class="relative z-10">
+                <span class="bg-amber-400 text-slate-950 text-xs uppercase font-extrabold px-3 py-1 rounded-full tracking-wider">GAMBAR 1.1 - BRAIN ROT</span>
+                <h2 class="heading-font text-3xl md:text-4xl font-bold mt-3 mb-2">Infografik Interaktif: Dampak Brain Rot</h2>
+                <p class="text-emerald-100 max-w-2xl text-sm md:text-base leading-relaxed">
+                    Mari pelajari bagaimana pola pemakaian teknologi memengaruhi kestabilan sel saraf (neuron) dan sistem koordinasi tubuh kita melalui infografik di bawah ini.
+                </p>
+            </div>
+        </div>
+
+        <!-- Layout Utama Infografik -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+            
+            <!-- Kolom Kiri: Ilustrasi Utama Otak Pusing (5 Kolom) -->
+            <div class="lg:col-span-5 bg-white p-6 rounded-2xl shadow-md border border-slate-100 flex flex-col justify-between items-center min-h-[450px]">
+                <div class="w-full text-center mb-4">
+                    <span class="text-xs font-bold uppercase tracking-widest text-slate-400">Model Visual Sel Saraf & Otak</span>
+                    <h3 class="heading-font text-2xl font-bold text-slate-800 mt-1">Neuroplastisitas Negatif</h3>
+                </div>
+
+                <!-- Ilustrasi SVG Otak Pusing Interaktif -->
+                <div class="relative w-64 h-64 flex items-center justify-center my-6">
+                    <!-- Sinyal Pancaran Gelombang Wifi di Belakang -->
+                    <div class="absolute inset-0 bg-red-100 rounded-full filter blur-xl opacity-40 animate-pulse"></div>
+                    
+                    <svg class="w-56 h-56 animate-float relative z-10" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Kabel/Antena di Atas Otak -->
+                        <path d="M100 50 C100 20, 80 30, 80 15" stroke="#475569" stroke-width="4" stroke-linecap="round"/>
+                        <circle cx="80" cy="15" r="7" fill="#dc2626" />
+                        <circle cx="80" cy="15" r="12" fill="#dc2626" fill-opacity="0.2" class="animate-ping" />
+
+                        <!-- Badan Kiri Otak (Pink Tua) -->
+                        <path d="M100 55 C70 55, 45 70, 45 95 C45 105, 50 115, 60 120 C55 125, 55 135, 65 140 C60 145, 65 155, 80 155 C90 155, 95 150, 100 145" fill="#f43f5e" />
+                        <!-- Belahan Otak Kiri Detail Guratan -->
+                        <path d="M60 95 C65 90, 75 90, 80 95 M55 115 C65 110, 70 120, 80 115 M70 140 C75 135, 85 135, 90 140" stroke="#be123c" stroke-width="3" stroke-linecap="round" />
+
+                        <!-- Badan Kanan Otak (Pink Terang) -->
+                        <path d="M100 55 C130 55, 155 70, 155 95 C155 105, 150 115, 140 120 C145 125, 145 135, 135 140 C140 145, 135 155, 120 155 C110 155, 105 150, 100 145" fill="#fda4af" />
+                        <!-- Belahan Otak Kanan Detail Guratan -->
+                        <path d="M140 95 C135 90, 125 90, 120 95 M145 115 C135 110, 130 120, 120 115 M130 140 C125 135, 115 135, 110 140" stroke="#f43f5e" stroke-width="3" stroke-linecap="round" />
+
+                        <!-- Garis Batas Tengah -->
+                        <path d="M100 55 V145" stroke="#be123c" stroke-width="3" />
+
+                        <!-- Mata Spiral Kiri (Pusing) -->
+                        <g transform="translate(75, 95)">
+                            <circle cx="0" cy="0" r="14" fill="white" stroke="#1e293b" stroke-width="3" />
+                            <path class="spiral-eye" d="M0 0 C-4 -4, -8 0, -4 6 C2 10, 8 4, 4 -4 C0 -8, -10 -2, -6 6 C-2 10, 10 10, 6 -6" stroke="#1e293b" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+                        </g>
+
+                        <!-- Mata Spiral Kanan (Pusing) -->
+                        <g transform="translate(125, 95)">
+                            <circle cx="0" cy="0" r="14" fill="white" stroke="#1e293b" stroke-width="3" />
+                            <path class="spiral-eye" d="M0 0 C-4 -4, -8 0, -4 6 C2 10, 8 4, 4 -4 C0 -8, -10 -2, -6 6 C-2 10, 10 10, 6 -6" stroke="#1e293b" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+                        </g>
+
+                        <!-- Mulut Gemetar -->
+                        <path d="M90 125 Q95 120 100 125 T110 125" stroke="#1e293b" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+
+                        <!-- Keringat Dingin -->
+                        <path d="M165 95 C165 93, 163 90, 161 92 C159 94, 159 98, 161 100 C163 102, 165 100, 165 95Z" fill="#38bdf8" />
+                        <path d="M172 105 C172 103, 170 100, 168 102 C166 104, 166 108, 168 110 C170 112, 172 110, 172 105Z" fill="#38bdf8" />
+                    </svg>
+                </div>
+
+                <div class="bg-rose-50 border border-rose-100 rounded-xl p-4 w-full text-center">
+                    <p class="text-xs text-rose-800 font-medium leading-relaxed">
+                        "Asupan informasi digital pasif instan yang berlebihan dapat memicu <strong>Neuroplastisitas Negatif</strong>—penurunan kapasitas koordinasi, konsentrasi, dan regulasi emosi otak."
+                    </p>
+                </div>
+            </div>
+
+            <!-- Kolom Kanan: Data, Penyebab, Dampak, Solusi (7 Kolom) -->
+            <div class="lg:col-span-7 flex flex-col gap-6">
+                
+                <!-- Stat Card Gen Z -->
+                <div class="bg-gradient-to-br from-amber-50 to-orange-50 border border-amber-100 rounded-2xl p-6 flex flex-col sm:flex-row items-center gap-6 shadow-sm">
+                    <div class="relative flex-shrink-0">
+                        <svg class="w-24 h-24 transform -rotate-90">
+                            <circle cx="48" cy="48" r="40" stroke="#fed7aa" stroke-width="8" fill="transparent"/>
+                            <circle cx="48" cy="48" r="40" stroke="#f59e0b" stroke-width="8" fill="transparent" stroke-dasharray="251.2" stroke-dashoffset="92.9"/>
+                        </svg>
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <span class="heading-font text-2xl font-bold text-amber-700">63%</span>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="text-sm font-bold text-amber-900 tracking-wide uppercase">Gaya Hidup Era Digital</h4>
+                        <p class="text-slate-700 text-sm mt-1 leading-relaxed">
+                            Sebanyak <strong>63% Gen Z</strong> memilih melakukan aktivitas <em class="text-amber-800 font-semibold">scrolling</em> media sosial (seperti menonton video pendek berdurasi cepat) saat menikmati waktu senggang mereka.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Pembagian Penyebab & Dampak -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    
+                    <!-- Penyebab Card -->
+                    <div class="bg-white p-5 rounded-2xl shadow-sm border border-slate-100">
+                        <div class="flex items-center gap-2.5 mb-3 text-red-600">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
+                            </svg>
+                            <h3 class="heading-font font-bold text-slate-800 text-lg">Penyebab</h3>
+                        </div>
+                        <div class="bg-red-50/50 rounded-xl p-3 border border-red-50">
+                            <p class="text-sm font-semibold text-red-800">Penggunaan Teknologi Berlebihan</p>
+                            <p class="text-xs text-slate-600 mt-1 leading-relaxed">
+                                Paparan gawai tiada henti membanjiri sel sinapsis saraf dengan dopamin buatan dalam jumlah masif dan instan.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Dampak Card -->
+                    <div class="bg-white p-5 rounded-2xl shadow-sm border border-slate-100">
+                        <div class="flex items-center gap-2.5 mb-3 text-rose-600">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                            </svg>
+                            <h3 class="heading-font font-bold text-slate-800 text-lg">Dampak Nyata</h3>
+                        </div>
+                        <ul class="space-y-2 text-xs text-slate-700">
+                            <li class="flex items-start gap-1.5">
+                                <span class="text-rose-500 font-bold">•</span>
+                                <span>Kesehatan mental & emosional terganggu</span>
+                            </li>
+                            <li class="flex items-start gap-1.5">
+                                <span class="text-rose-500 font-bold">•</span>
+                                <span>Menurunnya fokus & sulit konsentrasi</span>
+                            </li>
+                            <li class="flex items-start gap-1.5">
+                                <span class="text-rose-500 font-bold">•</span>
+                                <span>Kurang berempati & sulit bersosialisasi</span>
+                            </li>
+                            <li class="flex items-start gap-1.5">
+                                <span class="text-rose-500 font-bold">•</span>
+                                <span>Sakit fisik (kelelahan retina & insomnia)</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                </div>
+
+                <!-- Cara Mengatasi (Cinta Diri & Lingkungan) -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+                    <div class="flex items-center gap-2.5 mb-4 text-emerald-700">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                        </svg>
+                        <h3 class="heading-font font-bold text-slate-800 text-lg">Cara Mengatasi (Aksi Cinta Diri & Lingkungan)</h3>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs">
+                        <div class="flex items-center gap-3 p-2.5 bg-emerald-50/50 rounded-xl border border-emerald-100/50">
+                            <span class="bg-emerald-600 text-white rounded-lg p-1.5">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+                            </span>
+                            <div>
+                                <p class="font-bold text-slate-800">Terapkan Screen Time</p>
+                                <p class="text-slate-500 text-[10px]">Batasi durasi layar maksimal 2 jam harian.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-3 p-2.5 bg-emerald-50/50 rounded-xl border border-emerald-100/50">
+                            <span class="bg-emerald-600 text-white rounded-lg p-1.5">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" /></svg>
+                            </span>
+                            <div>
+                                <p class="font-bold text-slate-800">Bijak Mengonsumsi Konten</p>
+                                <p class="text-slate-500 text-[10px]">Pilihlah bacaan literatur edukatif.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-3 p-2.5 bg-emerald-50/50 rounded-xl border border-emerald-100/50">
+                            <span class="bg-emerald-600 text-white rounded-lg p-1.5">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" /></svg>
+                            </span>
+                            <div>
+                                <p class="font-bold text-slate-800">Bebas Gawai Sebelum Tidur</p>
+                                <p class="text-slate-500 text-[10px]">Matikan koneksi internet 1 jam sebelum tidur.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-3 p-2.5 bg-emerald-50/50 rounded-xl border border-emerald-100/50">
+                            <span class="bg-emerald-600 text-white rounded-lg p-1.5">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" /></svg>
+                            </span>
+                            <div>
+                                <p class="font-bold text-slate-800">Perbanyak Aktivitas Fisik</p>
+                                <p class="text-slate-500 text-[10px]">Rutinkan olahraga ringan di area luar.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Bagian Interaktif: Tes Mandiri Risiko Neuroplastisitas -->
+        <section class="mt-12 bg-white p-6 md:p-8 rounded-3xl shadow-md border border-slate-100">
+            <div class="max-w-3xl mx-auto text-center mb-8">
+                <span class="bg-teal-100 text-teal-800 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">Aktivitas Mandiri</span>
+                <h3 class="heading-font text-2xl md:text-3xl font-bold text-slate-800 mt-2">Kalkulator Tingkat Risiko Brain Rot</h3>
+                <p class="text-slate-500 text-sm mt-2">
+                    Gunakan kuesioner ilmiah sederhana ini untuk mengecek kondisi kesehatan koordinasi saraf Anda sendiri secara jujur.
+                </p>
+            </div>
+
+            <div class="max-w-2xl mx-auto space-y-4">
+                <div class="flex items-start gap-3 p-3 bg-slate-50 rounded-xl hover:bg-slate-100 transition-colors">
+                    <input type="checkbox" id="q1" class="w-5 h-5 rounded text-emerald-600 focus:ring-emerald-500 mt-0.5 border-slate-300" onchange="hitungSkor()">
+                    <label for="q1" class="text-sm text-slate-700 leading-relaxed cursor-pointer">Saya menghabiskan waktu layar <span class="font-bold text-rose-600">> 4 jam sehari</span> di luar kebutuhan belajar.</label>
+                </div>
+                <div class="flex items-start gap-3 p-3 bg-slate-50 rounded-xl hover:bg-slate-100 transition-colors">
+                    <input type="checkbox" id="q2" class="w-5 h-5 rounded text-emerald-600 focus:ring-emerald-500 mt-0.5 border-slate-300" onchange="hitungSkor()">
+                    <label for="q2" class="text-sm text-slate-700 leading-relaxed cursor-pointer">Saya sering melakukan <span class="font-bold">doom scrolling</span> sebelum tidur dan sulit tertidur lelap.</label>
+                </div>
+                <div class="flex items-start gap-3 p-3 bg-slate-50 rounded-xl hover:bg-slate-100 transition-colors">
+                    <input type="checkbox" id="q3" class="w-5 h-5 rounded text-emerald-600 focus:ring-emerald-500 mt-0.5 border-slate-300" onchange="hitungSkor()">
+                    <label for="q3" class="text-sm text-slate-700 leading-relaxed cursor-pointer">Saya merasa sangat susah berkonsentrasi membaca buku atau menyimak penjelasan guru di kelas.</label>
+                </div>
+                <div class="flex items-start gap-3 p-3 bg-slate-50 rounded-xl hover:bg-slate-100 transition-colors">
+                    <input type="checkbox" id="q4" class="w-5 h-5 rounded text-emerald-600 focus:ring-emerald-500 mt-0.5 border-slate-300" onchange="hitungSkor()">
+                    <label for="q4" class="text-sm text-slate-700 leading-relaxed cursor-pointer">Saya merasa cemas, gelisah, atau pusing jika tidak memegang ponsel dalam waktu 1 jam.</label>
+                </div>
+
+                <!-- Bagian Output Hasil Perhitungan -->
+                <div id="result-box" class="mt-8 p-6 rounded-2xl text-center border transition-all duration-300 bg-emerald-50 border-emerald-100">
+                    <h4 class="text-xs font-bold text-slate-400 tracking-wider uppercase">STATUS KESEHATAN SARAF ANDA</h4>
+                    <p id="result-title" class="heading-font text-2xl font-bold text-emerald-700 mt-1">Saraf Sehat (Neuroplastisitas Positif)</p>
+                    <p id="result-desc" class="text-slate-600 text-xs mt-2 max-w-md mx-auto">
+                        Luar biasa! Koordinasi sel saraf dan pola fokus Anda dalam kondisi prima. Teruskan komitmen menjaga kesehatan organ tubuh dari radiasi digital berlebih.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-slate-900 text-slate-400 py-8 px-6 mt-16 border-t border-slate-800 text-center text-xs">
+        <div class="max-w-6xl mx-auto space-y-2">
+            <p class="text-slate-200 font-bold heading-font">MTsN 1 Kota Malang - Departemen Sains Terintegrasi</p>
+            <p class="text-slate-300 font-semibold text-[11px]">Dibuat oleh: Mohamad Kholish Widodo, S.Pd., M.Pd.</p>
+            <p>Adaptasi Digital Materi Buku Paket Pelajaran IPA Kelas IX Edisi Revisi (Kemendikbudristek BSKAP 2025)</p>
+            <p class="text-[10px] opacity-50">&copy; 2026 MTsN 1 Kota Malang. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Logika Javascript Interaktif Kalkulator -->
+    <script>
+        function hitungSkor() {
+            let skor = 0;
+            if (document.getElementById('q1').checked) skor++;
+            if (document.getElementById('q2').checked) skor++;
+            if (document.getElementById('q3').checked) skor++;
+            if (document.getElementById('q4').checked) skor++;
+
+            const resultBox = document.getElementById('result-box');
+            const resultTitle = document.getElementById('result-title');
+            const resultDesc = document.getElementById('result-desc');
+
+            if (skor === 0) {
+                resultBox.className = "mt-8 p-6 rounded-2xl text-center border transition-all duration-300 bg-emerald-50 border-emerald-100";
+                resultTitle.className = "heading-font text-2xl font-bold text-emerald-700 mt-1";
+                resultTitle.innerText = "Saraf Sehat (Neuroplastisitas Positif)";
+                resultDesc.innerText = "Luar biasa! Koordinasi sel saraf dan pola fokus Anda dalam kondisi prima. Teruskan komitmen menjaga kesehatan organ tubuh dari radiasi digital berlebih.";
+            } else if (skor <= 2) {
+                resultBox.className = "mt-8 p-6 rounded-2xl text-center border transition-all duration-300 bg-amber-50 border-amber-100";
+                resultTitle.className = "heading-font text-2xl font-bold text-amber-700 mt-1";
+                resultTitle.innerText = "Risiko Ringan (Butuh Pengendalian)";
+                resultDesc.innerText = "Waspada! Sinyal overstimulation digital mulai mengganggu kerja dendrit sel saraf Anda. Mulailah terapkan pembatasan screen time secara berkala.";
+            } else {
+                resultBox.className = "mt-8 p-6 rounded-2xl text-center border transition-all duration-300 bg-rose-50 border-rose-100 animate-pulse";
+                resultTitle.className = "heading-font text-2xl font-bold text-rose-700 mt-1";
+                resultTitle.innerText = "Bahaya Brain Rot (Neuroplastisitas Negatif)";
+                resultDesc.innerText = "Peringatan! Tingginya beban stimulasi digital memicu kelelahan fungsional sel saraf otak. Lakukan aksi nyata 'Digital Detox' segera demi kelangsungan fokus belajar.";
+            }
+        }
+    </script>
+</body>
+</html>
